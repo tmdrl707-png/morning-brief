@@ -1,0 +1,16 @@
+대본 3894자, 문단 13개
+덩어리 4개
+API 키 길이: 53자
+[1/4] gemini-3.1-flash-tts-preview 시도 1 실패: 응답에 오디오가 없음: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your request, or try your request in unary mode if streaming
+[1/4] gemini-3.1-flash-tts-preview 시도 2 실패: 응답에 오디오가 없음: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your request, or try your request in unary mode if streaming
+[1/4] gemini-3.1-flash-tts-preview 시도 3 실패: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE
+[1/4] gemini-3.1-flash-tts-preview 시도 4 실패: 응답에 오디오가 없음: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your request, or try your request in unary mode if streaming
+[1/4] 완료 (gemini-2.5-flash-preview-tts), 누적 145초
+[2/4] 완료 (gemini-2.5-flash-preview-tts), 누적 306초
+[3/4] 완료 (gemini-2.5-flash-preview-tts), 누적 464초
+[4/4] 완료 (gemini-2.5-flash-preview-tts), 누적 516초
+완성: pub/2026-12-12.mp3 (8.6분, 모델 gemini-2.5-flash-preview-tts, 목소리 Erinome)
