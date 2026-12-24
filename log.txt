@@ -1,0 +1,11 @@
+대본 3306자, 문단 12개
+덩어리 3개
+API 키 길이: 53자
+[1/3] gemini-3.1-flash-tts-preview 시도 1 실패: 응답에 오디오가 없음: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your request, or try your request in unary mode if streaming
+[1/3] gemini-3.1-flash-tts-preview 시도 2 실패: 응답에 오디오가 없음: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your request, or try your request in unary mode if streaming
+[1/3] gemini-3.1-flash-tts-preview 시도 3 실패: 응답에 오디오가 없음: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your request, or try your request in unary mode if streaming
+[1/3] gemini-3.1-flash-tts-preview 시도 4 실패: 응답에 오디오가 없음: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your request, or try your request in unary mode if streaming
+[1/3] 완료 (gemini-2.5-flash-preview-tts), 누적 158초
+[2/3] 완료 (gemini-2.5-flash-preview-tts), 누적 311초
+[3/3] 완료 (gemini-2.5-flash-preview-tts), 누적 439초
+완성: pub/2026-12-25.mp3 (7.3분, 모델 gemini-2.5-flash-preview-tts, 목소리 Erinome)
